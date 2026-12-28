@@ -1,0 +1,17 @@
+{
+  "name": "sonora-android",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sonora offline music player Android app",
+  "scripts": {
+    "build": "npx cap sync android",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}

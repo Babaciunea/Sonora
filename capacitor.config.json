@@ -1,0 +1,10 @@
+{
+  "appId": "ro.sonora.music",
+  "appName": "Sonora",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#030303",
+  "android": {
+    "allowMixedContent": false
+  }
+}
